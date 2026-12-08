@@ -31,12 +31,12 @@
 		<dc:title id="title">A Confession</dc:title>
 		<meta property="file-as" refines="#title">Confession, A</meta>
 		<dc:subject id="subject-1">Tolstoy, Leo, graf, 1828-1910--Religion</dc:subject>
-		<dc:subject id="subject-2">Faith</dc:subject>
-		<dc:subject id="subject-3">Christianity</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Faith</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85046928</meta>
+		<dc:subject id="subject-3">Christianity</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85025219</meta>
 		<meta property="schema:genre">Philosophy</meta>
